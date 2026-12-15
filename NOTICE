@@ -2,13 +2,20 @@ THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
 ============================================================
 
 Project: fetch-by-similarity-submission
-Generated: 2026-10-17
+Generated: 2026-12-15
 Tool: SCANOSS (snippet detection with License dataset)
-Components: 92
+Components: 90
 
 This file lists all third-party software components detected
 in this repository, along with their licenses and copyright
 notices as required by those licenses.
+
+------------------------------------------------------------
+
+WARNING: The following component(s) have no license information.
+These require manual review to determine licensing terms.
+
+  - goog-coredumper/google-perftools (https://sourceforge.net/projects/goog-coredumper/google-perftools)
 
 ------------------------------------------------------------
 
@@ -19,7 +26,7 @@ LICENSE SUMMARY
   AFL-2.1: 1 component(s)
   AFL-3.0 AND GPL-2.0-only AND AFL-2.1 AND GPL-2.0-or-later AND MIT AND GPL-1.0-or-later: 1 component(s)
   AGPL-3.0-only [COPYLEFT]: 1 component(s)
-  Apache-2.0: 20 component(s)
+  Apache-2.0: 21 component(s)
   Apache-2.0 AND Apache-2.0 AND OpenSSL: 1 component(s)
   Apache-2.0 WITH LLVM-exception: 3 component(s)
   Apache-2.0 WITH LLVM-exception AND NCSA: 2 component(s)
@@ -27,12 +34,12 @@ LICENSE SUMMARY
   Artistic-1.0-Perl: 1 component(s)
   Artistic-1.0-Perl OR GPL-1.0-or-later: 1 component(s)
   Artistic-2.0: 1 component(s)
-  BSD-2-Clause: 9 component(s)
+  BSD-2-Clause: 8 component(s)
   BSD-2-Clause AND BSD-3-Clause: 1 component(s)
   BSD-2-Clause AND LGPL-2.1-only: 1 component(s)
   BSD-2-Clause-Darwin: 1 component(s)
   BSD-2-Clause-Patent: 1 component(s)
-  BSD-3-Clause: 35 component(s)
+  BSD-3-Clause: 34 component(s)
   BSD-3-Clause AND GPL-2.0-only AND BSD-3-Clause OR GPL-2.0-or-later AND GPL-1.0-or-later: 1 component(s)
   BSD-3-Clause AND ISC AND ISC AND MIT AND MIT: 1 component(s)
   BSD-3-Clause-LBNL: 1 component(s)
@@ -45,7 +52,7 @@ LICENSE SUMMARY
   CC-BY-3.0: 1 component(s)
   CC-BY-3.0-AT: 1 component(s)
   CC-BY-3.0-US: 1 component(s)
-  CC-BY-4.0: 1 component(s)
+  CC-BY-4.0: 2 component(s)
   CC-BY-NC-1.0: 1 component(s)
   CC-BY-NC-2.0: 1 component(s)
   CC-BY-NC-2.5: 1 component(s)
@@ -95,7 +102,7 @@ LICENSE SUMMARY
   GPL-2.0-or-later [COPYLEFT]: 2 component(s)
   GPL-3.0-linking-exception: 1 component(s)
   GPL-3.0-linking-source-exception: 1 component(s)
-  GPL-3.0-only [COPYLEFT]: 5 component(s)
+  GPL-3.0-only [COPYLEFT]: 6 component(s)
   GPL-3.0-only AND BSD-3-Clause AND GPL-1.0-or-later AND GPL-2.0-only: 1 component(s)
   GPL-3.0-only AND GPL-1.0-or-later AND BSD-3-Clause: 1 component(s)
   GPL-3.0-or-later AND FSFAP: 1 component(s)
@@ -121,7 +128,7 @@ LICENSE SUMMARY
   LGPL-2.1-or-later AND LLGPL: 1 component(s)
   LGPL-2.1-or-later AND MPL-1.0 AND GPL-1.0-or-later: 1 component(s)
   LGPL-3.0-linking-exception: 1 component(s)
-  LGPL-3.0-only [COPYLEFT]: 1 component(s)
+  LGPL-3.0-only [COPYLEFT]: 2 component(s)
   LGPL-3.0-only AND CC-BY-SA-3.0: 1 component(s)
   LGPLLR: 1 component(s)
   LPPL-1.0: 1 component(s)
@@ -131,7 +138,7 @@ LICENSE SUMMARY
   LPPL-1.3c: 1 component(s)
   Libpng: 1 component(s)
   Linux-syscall-note: 1 component(s)
-  MIT: 25 component(s)
+  MIT: 24 component(s)
   MIT AND Apache-2.0: 1 component(s)
   MIT AND GPL-2.0-only AND GPL-1.0-or-later AND MIT AND GPL-1.0-or-later AND MIT AND Boehm-GC AND GPL-1.0-or-later: 1 component(s)
   MIT AND GPL-3.0-only: 1 component(s)
@@ -189,14 +196,6 @@ COMPONENT ATTRIBUTIONS
     Copyright 1994; 1995; 1996; 1999; 2000; 2001; 2002 Free Software
     Copyright 1994; 1995; 1996; 1999; 2000; 2001; 2002 Free Software Foundation; Inc.
   License: 0BSD, 0BSD AND GPL-2.0-only AND GPL-3.0-only AND LGPL-2.1-only, AFL-2.1, AFL-3.0 AND GPL-2.0-only AND AFL-2.1 AND GPL-2.0-or-later AND MIT AND GPL-1.0-or-later, AGPL-3.0-only, Apache-2.0, Apache-2.0 AND Apache-2.0 AND OpenSSL, Apache-2.0 WITH LLVM-exception, Apache-2.0 WITH LLVM-exception AND NCSA, Artistic-1.0-Perl, Artistic-1.0-Perl OR GPL-1.0-or-later, Artistic-2.0, BSD-2-Clause, BSD-2-Clause AND BSD-3-Clause, BSD-2-Clause AND LGPL-2.1-only, BSD-2-Clause-Darwin, BSD-2-Clause-Patent, BSD-3-Clause, BSD-3-Clause AND GPL-2.0-only AND BSD-3-Clause OR GPL-2.0-or-later AND GPL-1.0-or-later, BSD-3-Clause AND ISC AND ISC AND MIT AND MIT, BSD-4-Clause-UC, BSD-Attribution-HPND-disclaimer, BSL-1.0, CC-BY-1.0, CC-BY-2.0, CC-BY-2.5, CC-BY-3.0, CC-BY-3.0-AT, CC-BY-3.0-US, CC-BY-4.0, CC-BY-NC-1.0, CC-BY-NC-2.0, CC-BY-NC-2.5, CC-BY-NC-3.0, CC-BY-NC-ND-1.0, CC-BY-NC-ND-2.5, CC-BY-NC-ND-3.0, CC-BY-NC-ND-3.0-IGO, CC-BY-NC-SA-1.0, CC-BY-NC-SA-2.0, CC-BY-NC-SA-2.5, CC-BY-NC-SA-3.0, CC-BY-ND-1.0, CC-BY-ND-2.5, CC-BY-ND-3.0, CC-BY-ND-4.0, CC-BY-SA-1.0, CC-BY-SA-2.0, CC-BY-SA-2.0-UK, CC-BY-SA-2.1-JP, CC-BY-SA-2.5, CC-BY-SA-3.0, CC-BY-SA-3.0 AND GPL-2.0-or-later AND CC-BY-4.0 AND GPL-2.0-only, CC-BY-SA-3.0-AT, CC-BY-SA-4.0, CC-PDDC, CC0-1.0, CC0-1.0 OR Apache-2.0 AND CC0-1.0 AND Apache-2.0 AND CC0-1.0 AND Apache-2.0, CDDL-1.0, CDDL-1.1, CPL-1.0, EPL-1.0, EPL-2.0, FSFAP, GCC-exception-3.1, GFDL-1.1-only, GFDL-1.2-only, GFDL-1.3-only, GPL-1.0-only, GPL-1.0-or-later, GPL-1.0-or-later AND BSD-3-Clause, GPL-1.0-or-later AND CC-BY-4.0, GPL-1.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only, GPL-1.0-or-later AND GPL-3.0-only AND MIT, GPL-2.0-only, GPL-2.0-only AND GPL-3.0-only AND GPL-1.0-or-later AND GPL-1.0-or-later AND GPL-2.0-only, GPL-3.0-linking-exception, GPL-3.0-linking-source-exception, GPL-3.0-only, GPL-3.0-only AND BSD-3-Clause AND GPL-1.0-or-later AND GPL-2.0-only, GPL-3.0-only AND GPL-1.0-or-later AND BSD-3-Clause, GPL-3.0-or-later AND FSFAP, GPL-CC-1.0, HPND, HPND AND MIT-open-group, HPND AND MIT-open-group AND HPND-DEC, HPND-DEC AND MIT-open-group, HPND-sell-variant, HPND-sell-variant AND MIT, ICU, ISC, ISC AND BSD-Source-Code AND BSD-3-Clause AND BSD-2-Clause AND Zlib, LGPL-2.0-only, LGPL-2.0-or-later AND LGPL-2.1-or-later, LGPL-2.1-only, LGPL-2.1-only AND GPL-1.0-or-later AND LGPL-2.1-or-later, LGPL-2.1-only AND GPL-2.0-only AND GPL-2.0-only, LGPL-2.1-only AND GPL-2.0-only AND LGPL-2.1-only, LGPL-2.1-or-later, LGPL-2.1-or-later AND GPL-3.0-or-later, LGPL-2.1-or-later AND LGPL-2.0-or-later, LGPL-2.1-or-later AND LLGPL, LGPL-2.1-or-later AND MPL-1.0 AND GPL-1.0-or-later, LGPL-3.0-linking-exception, LGPL-3.0-only, LGPL-3.0-only AND CC-BY-SA-3.0, LGPLLR, LPPL-1.0, LPPL-1.1, LPPL-1.2, LPPL-1.3a, LPPL-1.3c, Libpng, Linux-syscall-note, MIT, MIT AND Apache-2.0, MIT AND GPL-2.0-only AND GPL-1.0-or-later AND MIT AND GPL-1.0-or-later AND MIT AND Boehm-GC AND GPL-1.0-or-later, MIT AND GPL-3.0-only, MIT AND HPND-sell-variant, MIT AND HPND-sell-variant AND MIT AND HPND AND MIT-open-group AND X11, MIT AND MIT-open-group, MIT AND X11-distribute-modifications-variant, MIT OR PSF-2.0, MIT-0, MIT-open-group, MIT-open-group AND HPND-sell-variant, MIT-open-group AND X11, MPL-1.0, MPL-1.1, MPL-2.0, MPL-2.0 AND Apache-2.0, OFL-1.1, OFL-1.1 AND Apache-2.0, OLDAP-2.8, PHP-3.0, PHP-3.01, Ruby, SGI-B-2.0, Sleepycat AND BSD-3-Clause, Spencer-86, Swift-exception AND u-boot-exception-2.0 AND WxWindows-exception-3.1, TU-Berlin-2.0, Unlicense, W3C, WTFPL, X11, X11 AND MIT, X11-distribute-modifications-variant, ZPL-1.1, ZPL-2.0, ZPL-2.1, Zlib, bzip2-1.0.6, curl, libtiff, snprintf
-
-  AStarSearch
-  Version: 1.0
-  Source: https://github.com/eliainnocenti/AStarSearch
-  PURL: pkg:github/eliainnocenti/astarsearch
-  Copyright:
-    Copyright 2007; Google Inc.
-  License: BSD-3-Clause
 
   automated-fuzzer
   Version: test
@@ -338,17 +337,6 @@ COMPONENT ATTRIBUTIONS
     Copyright 2025 CodSpeed Technology SAS and contributors
   License: MIT
 
-  Common
-  Version: v1
-  Source: https://github.com/SFCMM/Common
-  PURL: pkg:github/sfcmm/common
-  Copyright:
-    Copyright (c) 2014 Jarryd Beck
-    Copyright (c) 2021; SFCMM
-    Copyright 2008; Google Inc.
-    Copyright copyright owner or entity authorized by
-  License: BSD-2-Clause
-
   conan-googletest
   Version: 1.9.0-b3
   Source: https://github.com/odant/conan-googletest
@@ -427,14 +415,6 @@ COMPONENT ATTRIBUTIONS
     Copyright 2005; Google Inc.
   License: Apache-2.0, BSD-3-Clause, MIT
 
-  DM-Project
-  Version: First-One
-  Source: https://github.com/Nekson228/DM-Project
-  PURL: pkg:github/nekson228/dm-project
-  Copyright:
-    Copyright 2008; Google Inc.
-  License: BSD-3-Clause
-
   doctest
   Version: v2.4.11
   Source: https://github.com/doctest/doctest
@@ -452,20 +432,102 @@ COMPONENT ATTRIBUTIONS
     Copyright (c) 2016-2023 Viktor Kirilov
   License: MPL-2.0
 
+  enterprise-firefox
+  Version: FIREFOX_123_0_RELEASE
+  Source: https://github.com/mozilla/enterprise-firefox
+  PURL: pkg:github/mozilla/enterprise-firefox
+  Copyright:
+    Copyright 2005; Google Inc.
+    Copyright 2008; Google Inc.
+    Copyright 2009; Google Inc.
+    Copyright 2015; Google Inc.
+    Copyright 2018; Google Inc.
+  License: BSD-3-Clause
+
   Fall_Semester_programing
   Version: 32-Linux
   Source: https://github.com/kirya23/fall_semester_programing
   PURL: pkg:github/kirya23/fall_semester_programing
   Copyright:
+    Copyright 1963-1965 Jane Doe Joe Blow John Coe
+    Copyright 1995-2003 Jean-loup Gailly and Mark Adler
+    Copyright 1995-2003 by Jean-loup Gailly
+    Copyright 1995-2010 Geodan Amsterdam  the Netherlands
+    Copyright 1995-2017 Jean-loup Gailly and Mark Adler
+    Copyright 1995-2022 Jean-loup Gailly and Mark Adler
+    Copyright 1996-2019 Julian R Seward. All
+    Copyright 1996-2019 Julian Seward  jseward@acm.org
+    Copyright 1998 by Bob Dellaca
+    Copyright 1998 by Jacques Nomssi Nzali
     Copyright 2000-2001 ; University of Notre Dame.
+    Copyright 2000-2011 Joerg Walter Mathias Koch David Bellot
+    Copyright 2001-2006 CrystalClear Software Inc
+    Copyright 2001-2014 Gennadiy Rozental. br
+    Copyright 2002 Vladimir Prus
     Copyright 2002-2003 ; Trustees of Indiana University.
+    Copyright 2002-2006 CrystalClear Software Inc
+    Copyright 2002-2006 Marcin Kalicinski br
+    Copyright 2003 Jeremy B. Maitin-Shepard
+    Copyright 2003 Vladimir Prus
+    Copyright 2003 by Cosmin Truta
+    Copyright 2003-2017 Beman Dawes
+    Copyright 2003-2024 Christopher M. Kohlhoff  chris at kohlhoff dot com
+    Copyright 2004 Vladimir Prus
+    Copyright 2005 Vladimir Prus
+    Copyright 2005-2008 Daniel James
+    Copyright 2006 Andy Tompkins
+    Copyright 2006 Marcin Kalicinski
+    Copyright 2006 Vladimir Prus
+    Copyright 2006-2010 John Maddock and Paul A. Bristow
+    Copyright 2006-2021 Emil Dotchevski. Distributed under the [Boost Software License Version 1.0] http:  www.boost.org LICENSE_1_0.txt
+    Copyright 2007 Vladimir Prus
+    Copyright 2007-2011 Barend Gehrels Amsterdam  the Netherlands
+    Copyright 2007-2013 Barend Gehrels Amsterdam  the Netherlands
     Copyright 2008 Google Inc
+    Copyright 2008 Jurko Gospodnetic
+    Copyright 2008 Paul A. Bristow John Maddock
+    Copyright 2008-2011 Bruno Lalande Paris  France
+    Copyright 2008-2013 Bruno Lalande Paris  France
+    Copyright 2008-2023 Emil Dotchevski and Reverge Studios Inc. Distributed under the [Boost Software License Version 1.0] http:  www.boost.
+    Copyright 2009 Sebastian Redl
+    Copyright 2009-2011 Mateusz Loskot London  UK
+    Copyright 2009-2013 Mateusz Loskot London  UK
+    Copyright 2010-2001 Timequake man
+    Copyright 2013 Christian Henning
+    Copyright 2013-2020 Boost.Test team
+    Copyright 2013-2022 Niels Lohmann
     Copyright 2014 Grav
     Copyright 2014 fqiang
+    Copyright 2015 John Maddock and Paul A. Bristow
     Copyright 2015-2016 Barrett Adair
+    Copyright 2016 John Maddock. Distributed under the Boost
     Copyright 2016 MATHIEU CORNIC
+    Copyright 2016 Nicolas Seriot
+    Copyright 2017 James E. King III
+    Copyright 2017 Rene Rivera
     Copyright 2017 Valere JEANTET
+    Copyright 2018 Joe Blow John Coe
+    Copyright 2018 John Maddock. Distributed under the Boost
+    Copyright 2018 Paul Fultz II
+    Copyright 2018 Peter Dimov
+    Copyright 2018-2021 Peter Dimov
+    Copyright 2018-2022 Peter Dimov
+    Copyright 2018-2023 Emil Dotchevski and Reverge Studios Inc. Distributed under the http:  www.boost.org LICENSE_1_0.txt[Boost Software Li
+    Copyright 2019 Damian Jarek
+    Copyright 2020 Peter Dimov
+    Copyright 2022 Christian Mazakas
+    Copyright 2022 Peter Dimov
+    Copyright 2022-2023 Christian Mazakas
+    Copyright 2022-2023 Peter Dimov
+    Copyright 2022-2023 Peter Dimov and Matt Borland and is distributed under
+    Copyright 2022-2024 Joaqu iacute;n M L oacute;pez Mu ntilde;oz
+    Copyright 2023 Alan de Freitas  alandefreitas@gmail.com)
+    Copyright 2023 Peter Dimov
+    Copyright 2023 Ren   Ferdinand Rivera Morell; Copyright Vladimir Prus; Copyright Jurko Gospodnetic
+    Copyright 2024 Braden Ganetsky
+    Copyright 2024 Christian Mazakas
     Copyright 2024 Google Inc
+    Copyright 2024 Peter Dimov
     Copyright 2007; Google Inc.
   License: Apache-2.0, BSD-3-Clause
 
@@ -607,6 +669,12 @@ COMPONENT ATTRIBUTIONS
     Copyright (c) 2014; Randolph Voorhies; Shane Grant
   License: BSD-3-Clause, BSL-1.0, MIT
 
+  goog-coredumper/google-perftools
+  Version: 0.1
+  Source: https://sourceforge.net/projects/goog-coredumper/google-perftools
+  PURL: pkg:sourceforge/goog-coredumper/google-perftools
+  License: UNKNOWN — requires manual review
+
   google-testmock
   Version: 1.14.0
   Source: https://www.nuget.org/packages/google-testmock
@@ -722,7 +790,7 @@ COMPONENT ATTRIBUTIONS
   License: MIT
 
   HELICS
-  Version: 1.0.0-beta.2
+  Version: v1.0.0-beta.2
   Source: https://github.com/GMLC-TDC/HELICS
   PURL: pkg:github/gmlc-tdc/helics
   Copyright:
@@ -750,7 +818,7 @@ COMPONENT ATTRIBUTIONS
 
   imodel-native
   Version: v4.0.6
-  Source: https://github.com/iTwin/imodel-native
+  Source: https://github.com/itwin/imodel-native
   PURL: pkg:github/itwin/imodel-native
   Copyright:
     Copyright 2008 Google Inc
@@ -831,9 +899,12 @@ COMPONENT ATTRIBUTIONS
     Copyright 1995-2024 Jean-loup Gailly and Mark Adler
     Copyright 1995-2026 Jean-loup Gailly and Mark Adler
     Copyright 1996-1997 Andreas Dilger
+    Copyright 1996-1997 Andreas Dilger are derived from libpng-0.88
     Copyright 1996-2010 the NASM Authors - All rights reserved
     Copyright 1998 Todd C. Miller  lt;Todd.Miller@courtesan.com gt;
+    Copyright 1998-2000 Glenn Randers-Pehrson are derived from
     Copyright 1998-2011 The OpenSSL Project.  All rights reserved.
+    Copyright 1999 Pai-Hsiang Hsiao
     Copyright 1999-2000 Ross Bencina and Phil Burk
     Copyright 2000 Dug Song  lt;dugsong@monkey.org gt;
     Copyright 2000-2007 Niels Provos  lt;provos@citi.umich.edu gt;
@@ -845,6 +916,7 @@ COMPONENT ATTRIBUTIONS
     Copyright 2003 Michael A. Davis  lt;mike@datanerds.net gt;
     Copyright 2003-2004 ; Mark Borgerding
     Copyright 2004 the University Corporation for Atmospheric
+    Copyright 2005 David Turner
     Copyright 2005 Steve Underwood
     Copyright 2005-2008 ; The Android Open Source Project
     Copyright 2005-2017 ; Xiph.Org Foundation
@@ -881,12 +953,14 @@ COMPONENT ATTRIBUTIONS
     Copyright 2017 ; The Android Open Source Project
     Copyright 2017 ; The CRC32C Authors.
     Copyright 2017 Roman Lebedev. All rights reserved
+    Copyright 2018-2019 Cosmin Truta
     Copyright 2019 Yibo Cai
     Copyright 2019 Zenichi Amano
     Copyright 2022 ; Google Inc.
     Copyright 2022 Google LLC
     Copyright 2023 The Chromium Authors
     Copyright 2024 The Bazel Authors
+    Copyright 2025 The syntaqlite Authors. All rights reserved
     Copyright 2016 Ismael Jimenez Martinez
     Copyright copyright owner or entity authorized by
   License: Apache-2.0
@@ -967,17 +1041,28 @@ COMPONENT ATTRIBUTIONS
   Source: https://github.com/llvm/llvm-project-legacy-branches
   PURL: pkg:github/llvm/llvm-project-legacy-branches
   Copyright:
+    Copyright 1984 Sun Microsystems Inc
+    Copyright 1991 Carnegie Mellon University
+    Copyright 1991 Free Software Foundation Inc
+    Copyright 1991 Regents of the University of California
     Copyright 1991 by the Massachusetts Institute of Technology
     Copyright 1992 Henry Spencer. All rights reserved
+    Copyright 1993 by Digital Equipment Corporation
+    Copyright 1995 96 97 Free Software Foundation Inc
     Copyright 1997-2014 Intel Corporation
     Copyright 1997-2016 Intel Corporation
+    Copyright 2000 Intel Corporation
+    Copyright 2003-2007 University of Illinois at Urbana-Champaign
     Copyright 2003-2009 Jonathan  Wolf  Rentzsch:  http:  rentzsch.com
+    Copyright 2003-2009 University of Illinois at Urbana-Champaign
+    Copyright 2003-2010 University of Illinois at Urbana-Champaign
     Copyright 2003-2012 University of Illinois at Urbana-Champaign
     Copyright 2003-2014 University of Illinois at Urbana-Champaign.
     Copyright 2003-2016 University of Illinois at Urbana-Champaign.
     Copyright 2004 Free Software Foundation Inc
     Copyright 2004 eXtensible Systems Inc
     Copyright 2006 Kirill Simonov
+    Copyright 2007-2010 University of Illinois at Urbana-Champaign
     Copyright 2007-2012 University of Illinois at Urbana-Champaign
     Copyright 2007-2014 University of Illinois at Urbana-Champaign.
     Copyright 2007-2015 University of Illinois at Urbana-Champaign.
@@ -1045,14 +1130,6 @@ COMPONENT ATTRIBUTIONS
   Copyright:
     Copyright 2006; Google Inc.
   License: BSD-3-Clause
-
-  nlohmann
-  Version: v3.10.5
-  Source: https://bitbucket.org/smi_multivet/nlohmann/get/v3.10.5.zip
-  PURL: pkg:bitbucket/smi_multivet/nlohmann
-  Copyright:
-    Copyright 2013-2022 Niels Lohmann
-  License: MIT
 
   nurikit
   Version: v0.1.0a14.post0
@@ -1192,7 +1269,6 @@ COMPONENT ATTRIBUTIONS
   PURL: pkg:googlesource/android/platform/external/googletest
   Copyright:
     Copyright 2024 Google Inc
-    Copyright 2006; Google Inc.
     Copyright 2007; Google Inc.
   License: BSD-3-Clause
 
@@ -1210,7 +1286,6 @@ COMPONENT ATTRIBUTIONS
   Source: https://github.com/hz-b/rayx
   PURL: pkg:github/hz-b/rayx
   Copyright:
-    Copyright 2005; Google Inc.
     Copyright 2007; Google Inc.
   License: MIT
 
@@ -1262,15 +1337,6 @@ COMPONENT ATTRIBUTIONS
   Copyright:
     Copyright 2008 Google Inc
   License: BSD-3-Clause, UNKNOWN
-
-  tcmalloc
-  Version: gperftools-2.1.90
-  Source: https://github.com/yangzhengxing/tcmalloc
-  PURL: pkg:github/yangzhengxing/tcmalloc
-  Copyright:
-    Copyright (c) 2005; Google Inc.
-    Copyright (c) 2013; Google Inc.
-  License: BSD-3-Clause
 
   Torque2D
   Version: v4.0-ea3
@@ -1346,6 +1412,14 @@ COMPONENT ATTRIBUTIONS
     Copyright 2018; Google Inc.
     Copyright 2019; Google LLC.
   License: Apache-2.0
+
+  yunpin-ime
+  Version: v0.1.0-preview.3
+  Source: https://github.com/kukuyan/yunpin-ime
+  PURL: pkg:github/kukuyan/yunpin-ime
+  Copyright:
+    Copyright 2020; Google Inc.
+  License: Apache-2.0, BSD-3-Clause, CC-BY-4.0, GPL-3.0-only, LGPL-3.0-only
 
 ------------------------------------------------------------
 
